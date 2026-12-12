@@ -7,7 +7,7 @@ params:
 resources:
 - params:
     cover: true
-  src: 038-dscf8396.jpg
+  src: 037-dscf8396.jpg
 title: featured.
 weight: 1
 ---

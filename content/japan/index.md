@@ -4,7 +4,7 @@ description: arigatou gozaimasu.
 resources:
 - params:
     cover: true
-  src: 065-dscf9960.jpg
+  src: 058-dscf9960.jpg
 title: japan.
 weight: 2
 ---

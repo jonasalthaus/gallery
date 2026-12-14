@@ -4,7 +4,7 @@ description: ''
 resources:
 - params:
     cover: true
-  src: 014-dscf6922.jpg
+  src: 020-dscf6922.jpg
 title: home.
 weight: 3
 ---

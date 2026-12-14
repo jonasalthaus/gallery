@@ -6,7 +6,7 @@ resources:
     cover: true
   src: 025-cover.jpg
 title: madeira lovers.
-weight: 6
+weight: 7
 ---
 
 dreamy memories from madeira

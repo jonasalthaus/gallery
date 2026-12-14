@@ -6,5 +6,5 @@ resources:
     cover: true
   src: 006-dscf6512.jpg
 title: street photography.
-weight: 9
+weight: 4
 ---

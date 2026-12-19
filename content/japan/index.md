@@ -6,7 +6,7 @@ resources:
     cover: true
   src: 059-dscf9960.jpg
 title: japan.
-weight: 2
+weight: 3
 ---
 
 arigatou gozaimasu.
